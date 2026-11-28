@@ -20,6 +20,19 @@ YouTube Music shows lyrics, but they're a plain, unsynced block of text from Lyr
 
 Most extensions "solve" this by rendering a **second lyrics panel** on top of the page. That breaks the native layout, fights with the queue sidebar, and never feels like part of YouTube Music.
 
+## Install
+
+**Easiest:** download the ZIP from the [latest release](https://github.com/SuDefRequests/ytmusic-synced-lyrics/releases/download/v1.0.2/synced-lyrics-ytmusic-v1.0.2.zip), unzip it, then:
+
+1. Open `chrome://extensions`
+2. Enable **Developer mode** (top-right)
+3. Click **Load unpacked** and select the unzipped `synced-lyrics-ytmusic` folder
+4. Open a song on [music.youtube.com](https://music.youtube.com) and select the **Lyrics** tab
+
+**From source:** clone this repo and follow the same steps, selecting the repo folder.
+
+To update: click the extension's **⟳ Reload** button, or remove and re-add it.
+
 ## What this extension does
 
 It replaces the plain lyrics **in place**, inside the existing Lyrics tab:
@@ -45,18 +58,6 @@ It replaces the plain lyrics **in place**, inside the existing Lyrics tab:
 
 YouTube Music's web client does **not** expose timed lyrics in its own responses, so an external source is unavoidable. LRCLIB is used because it's free, keyless and machine-readable.
 
-## Install
-
-**Easiest:** download the ZIP from the [latest release](https://github.com/SuDefRequests/ytmusic-synced-lyrics/releases/download/v1.0.2/synced-lyrics-ytmusic-v1.0.2.zip), unzip it, then:
-
-1. Open `chrome://extensions`
-2. Enable **Developer mode** (top-right)
-3. Click **Load unpacked** and select the unzipped `synced-lyrics-ytmusic` folder
-4. Open a song on [music.youtube.com](https://music.youtube.com) and select the **Lyrics** tab
-
-**From source:** clone this repo and follow the same steps, selecting the repo folder.
-
-To update: click the extension's **⟳ Reload** button, or remove and re-add it.
 
 ## Usage
 
@@ -76,13 +77,8 @@ To update: click the extension's **⟳ Reload** button, or remove and re-add it.
 - **Show source label** — small credit above the lyrics.
 - **Lyric source** — `Auto` (LRCLIB first, then YouTube), `LRCLIB`, or `YouTube`.
 
-## Limitations
 
-- Coverage depends on LRCLIB's catalogue. Songs with no synced lyrics keep the original plain view.
-- Word-level highlighting is *estimated* for line-only sources; it's visually close but not transcription-accurate.
-- YouTube's internal API is undocumented and may change — if lyrics stop loading, switch the source to **LRCLIB**.
-- Lyrics are copyrighted material. This project is intended for personal use.
-- Chrome does not allow installing loose `.crx` files from GitHub; distribution is a ZIP + **Load unpacked** until/unless this is published to the Chrome Web Store.
+- Note: Coverage depends on LRCLIB's catalogue. Songs with no synced lyrics keep the original plain view.
 
 ## Project structure
 
