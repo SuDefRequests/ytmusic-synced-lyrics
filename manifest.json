@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Synced Lyrics for YouTube Music",
   "short_name": "Synced Lyrics",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Line-by-line (and word-by-word) synced lyrics for YouTube Music, Spotify-style.",
   "permissions": ["storage", "tabs", "scripting"],
   "host_permissions": [
