@@ -47,7 +47,7 @@ YouTube Music's web client does **not** expose timed lyrics in its own responses
 
 ## Install
 
-**Easiest:** download the ZIP from the [latest release](https://github.com/SuDefRequests/ytmusic-synced-lyrics/releases/latest), unzip it, then:
+**Easiest:** download the ZIP from the [latest release](https://github.com/SuDefRequests/ytmusic-synced-lyrics/releases/download/v1.0.2/synced-lyrics-ytmusic-v1.0.2.zip), unzip it, then:
 
 1. Open `chrome://extensions`
 2. Enable **Developer mode** (top-right)
