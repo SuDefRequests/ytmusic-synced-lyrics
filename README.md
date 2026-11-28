@@ -4,6 +4,14 @@
 
 [Chrome / Brave / Edge / Vivaldi · Manifest V3 · No build step · No API key]
 
+## Before / after
+
+| YouTube Music default | With this extension |
+| --- | --- |
+| ![Plain, unsynced lyrics](docs/before.png) | ![Synced lyrics inside the native Lyrics tab](docs/after.png) |
+
+[Watch the 28-second demo →](docs/demo.mp4)
+
 ---
 
 ## The problem
