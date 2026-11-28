@@ -91,6 +91,16 @@ YouTube Music's web client does **not** expose timed lyrics in its own responses
 | `popup.html` / `popup.css` / `popup.js` | Settings popup |
 | `icons/` | Extension icons |
 
+## Similar projects
+
+This isn't the first synced-lyrics extension, and that's fine — different approaches suit different people:
+
+- [YouLy+](https://github.com/prjktla/YouLyPlus) — more features (translation, romanization, Apple Music/Tidal, theming), but renders its own full-screen player/lyrics overlay.
+- [Better Lyrics](https://chrome-stats.com/d/better-lyrics) — popular alternative with its own multi-provider setup.
+- [Lyrify](https://chrome-stats.com/d/lyrify-for-youtube-music) — another lightweight option.
+
+This project is intentionally the minimal version: no second player UI, no build step, one free keyless source, fully open source, and it stays inside YouTube Music's own Lyrics tab. If you want translations or Apple Music support, those projects are the better fit.
+
 ## Contributing
 
 Bug reports and PRs are welcome. Please include the song/artist, a screenshot, and which lyric source was selected.
