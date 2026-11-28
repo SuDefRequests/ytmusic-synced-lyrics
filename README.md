@@ -91,7 +91,6 @@ YouTube Music's web client does **not** expose timed lyrics in its own responses
 | `popup.html` / `popup.css` / `popup.js` | Settings popup |
 | `icons/` | Extension icons |
 
-# you want translations or Apple Music support, those projects are the better fit.
 
 ## Contributing
 
